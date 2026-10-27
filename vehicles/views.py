@@ -1,7 +1,7 @@
 import pandas as pd
 from django.conf import settings
 from django.shortcuts import render
-from .dashboard import frequency_table, count_chart
+from .dashboard import frequency_table
 
 
 def dashboard_view(request):
@@ -10,5 +10,4 @@ def dashboard_view(request):
 
     return render(request, "vehicles/index.html", {
         "frequency_table": frequency_table(df),
-        "count_chart": count_chart(df),
     })

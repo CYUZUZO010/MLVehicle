@@ -27,9 +27,6 @@
                     <a class="list-group-item list-group-item-action" href="#frequency-table">
                         Frequency Tables (One-way)
                     </a>
-                    <a class="list-group-item list-group-item-action" href="#count-chart">
-                        Vehicles by Manufacturer
-                    </a>
                 </div>
             </div>
 
@@ -52,16 +49,6 @@
                         </div>
                         <div class="card-body">
                             {{ frequency_table|safe }}
-                        </div>
-                    </div>
-
-                    <!-- Count chart -->
-                    <div id="count-chart" class="card shadow mb-5">
-                        <div class="card-header bg-primary text-white">
-                            Vehicles by Manufacturer
-                        </div>
-                        <div class="card-body">
-                            {{ count_chart|safe }}
                         </div>
                     </div>
 
